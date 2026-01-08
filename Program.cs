@@ -19,6 +19,7 @@ namespace ApiConsumePractice
             }
 
             Console.WriteLine();
+            Console.WriteLine();
 
             /*var user = await apiClient.GetUserByIdAsync(2);
             Console.WriteLine($"ID: {user.Id} - Nome: {user.FullName}");*/
